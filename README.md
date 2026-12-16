@@ -13,3 +13,5 @@ Run Supabase on your own Kubernetes cluster with the **Supabase Kubernetes Opera
 This community-maintained project is in early development. Its API may change.
 
 **[Read the documentation →](https://supabase-community.github.io/supabase-kubernetes/)**
+
+Trigg
