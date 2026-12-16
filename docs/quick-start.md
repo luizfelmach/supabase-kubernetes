@@ -22,7 +22,7 @@ Use matching versions of both charts. Run the installation commands in the same 
 
 <!-- x-release-please-start-version -->
 ```bash
-export SUPABASE_VERSION=0.8.6
+export SUPABASE_VERSION=1.0.0
 ```
 <!-- x-release-please-end -->
 
